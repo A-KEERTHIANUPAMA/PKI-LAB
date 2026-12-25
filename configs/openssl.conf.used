@@ -1,0 +1,51 @@
+[ ca ]
+default_ca = CA_default
+
+[ CA_default ]
+dir = .
+database = $dir/index.txt
+new_certs_dir = $dir/newcerts
+certificate = $dir/certs/rootcert.crt
+private_key = $dir/private/prica.key
+serial = $dir/serial
+crlnumber = $dir/crlnumber
+crl = $dir/crl/ca.crl
+default_md = sha256
+default_days = 365
+default_crl_days = 30
+policy = policy_any
+unique_subject = no
+
+[ policy_any ]
+commonName = supplied
+countryName = optional
+organizationName = optional
+
+[ req ]
+distinguished_name = req_dn
+prompt = no
+default_md = sha256
+
+[ req_dn ]
+CN = placeholder
+
+[ v3_ca ]
+basicConstraints = critical, CA:true
+keyUsage = critical, keyCertSign, cRLSign
+subjectKeyIdentifier = hash
+
+[ server_cert ]
+basicConstraints = CA:false
+keyUsage = critical, digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth
+subjectAltName = DNS:app.lab.local
+
+[ ocsp_cert ]
+basicConstraints = CA:false
+keyUsage = critical, digitalSignature
+extendedKeyUsage = critical, OCSPSigning
+
+[ tsa_cert ]
+basicConstraints = CA:false
+keyUsage = critical, digitalSignature
+extendedKeyUsage = critical, timeStamping

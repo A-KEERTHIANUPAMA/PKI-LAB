@@ -3,3 +3,11 @@
 *.pfx
 private/
 *.pvk
+*.bak
+*.old
+private/
+pki-lab/
+requester/
+signing-lab/
+screenshots/
+docs/learning-log.md
