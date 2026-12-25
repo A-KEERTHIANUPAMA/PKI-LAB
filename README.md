@@ -1,6 +1,4 @@
---- PKI LAB ---
-
-A small hands on project where I played both sides of a security team; a developer who asks for a signature or a certificate, and the person who is in charge of verifying and signing.
+PKI LAB : A small hands on project to observe and monitor the PKI lifecycle. It involves both the CA and the person asking for a certificate or signature from the CA.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 What I did:
 1. Built my own certificate authority with OpenSSL 
@@ -15,6 +13,7 @@ What I learnt:
 4. Private keys must never be sent and must always remain with the owner. If not, it violates the very principle of cryptography and confidentiality.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Commands used:
+
 --> openssl genrsa -aes256 -out privateca.key 4096
 
 This is used to create a private key using openssl
