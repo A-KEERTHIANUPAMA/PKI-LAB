@@ -19,6 +19,6 @@ and CRL published on the same date
 
 ----- ISSUES ENCOUNTERED: 
 1. generated rootcertificate without CA: TRUE option and inhibiting the very nature of the certificates.
-   To solve this the certificate was re-certificate with the same key
+   To solve this the certificate was re-certified with the same key
 
 
