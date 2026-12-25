@@ -8,7 +8,7 @@
   The artifact acme from the tusted pipeline, with proper ID
   THe signing purpose matches the ceryificate profile
   Timestamp is present
-- If there is any mismatches, escalate!!
+
 
 
 
